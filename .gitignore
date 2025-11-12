@@ -1,3 +1,9 @@
+# Ignore Python virtual environments for OctoFit backend
+octofit-tracker/backend/venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
 .DS_Store
 
 # Virtual Environment
